@@ -13,4 +13,4 @@ docker compose up
 
 ## IP 数据库
 
-下载 `ipinfo_lite.mmdb` 和 `GeoLite2-City.mmdb`， 和 `index.php` 放到一个目录
+下载 `ipinfo_lite.mmdb` 和 `GeoLite2-City.mmdb`， 放到 `index.php` 同文件夹
